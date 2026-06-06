@@ -1,0 +1,6 @@
+{
+  "name": "Creative Studios",
+  "description": "Premium B2B image architecture and asset telemetry agency based in Hong Kong and the GBA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
